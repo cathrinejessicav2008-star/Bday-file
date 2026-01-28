@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday ❤️</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+    }
+    h1 {
+      font-size: 40px;
+      color: #fff;
+    }
+    p {
+      font-size: 22px;
+      color: #fff;
+      max-width: 600px;
+      margin: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎉 Happy Birthday 🎉</h1>
+  <p id="message"></p>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const msg = params.get("msg");
+
+    document.getElementById("message").innerText =
+      msg ? decodeURIComponent(msg) : "Love you so much dear! Wishing you all the best things to happen in you life❤️";
+  </script>
+
+</body>
+</html>
